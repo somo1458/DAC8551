@@ -1,0 +1,122 @@
+# Editor and local workspace settings
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+
+# STM32CubeMX generated workspace metadata
+**/.mxproject
+
+# Local helper and non-source project report
+/keilkill.bat
+/DAC8551/DAC8551工程报告.md
+
+# Keil user, debugger, and RTE state
+*.uvguix.*
+*.uvopt
+*.uvoptx
+**/DebugConfig/
+**/RTE/
+**/JLinkSettings.ini
+**/JLinkLog.txt
+
+# Unused CMSIS components and device templates
+/DAC8551/Drivers/CMSIS/Core/
+/DAC8551/Drivers/CMSIS/Core_A/
+/DAC8551/Drivers/CMSIS/DAP/
+/DAC8551/Drivers/CMSIS/Documentation/
+/DAC8551/Drivers/CMSIS/DSP/
+/DAC8551/Drivers/CMSIS/NN/
+/DAC8551/Drivers/CMSIS/RTOS/
+/DAC8551/Drivers/CMSIS/RTOS2/
+/DAC8551/Drivers/CMSIS/Device/ST/STM32F4xx/Source/
+
+# Keep only the CMSIS headers used by STM32F407 with ARM Compiler 5
+/DAC8551/Drivers/CMSIS/Include/*
+!/DAC8551/Drivers/CMSIS/Include/cmsis_armcc.h
+!/DAC8551/Drivers/CMSIS/Include/cmsis_compiler.h
+!/DAC8551/Drivers/CMSIS/Include/cmsis_version.h
+!/DAC8551/Drivers/CMSIS/Include/core_cm4.h
+!/DAC8551/Drivers/CMSIS/Include/mpu_armv7.h
+/DAC8551/Drivers/CMSIS/Device/ST/STM32F4xx/Include/*
+!/DAC8551/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+!/DAC8551/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+!/DAC8551/Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+
+# Keep only HAL headers enabled by stm32f4xx_hal_conf.h
+/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/*
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/*
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+
+# Keep only HAL implementations referenced by the Keil project
+/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/*
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
+!/DAC8551/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+
+# Keil build output directories
+/DAC8551/MDK-ARM/DAC8551/
+/DAC8551/MDK-ARM/Objects/
+/DAC8551/MDK-ARM/Listings/
+
+# Compiler and linker artifacts
+*.axf
+*.bin
+*.crf
+*.d
+*.dep
+*.elf
+*.hex
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+*.omf
+*.plg
+*.rpt
+*.sct
+*.tra
+
+# Logs, backups, and temporary files
+*.bak
+*.ddk
+*.edk
+*.log
+*.mpf
+*.mpj
+*.tmp
+*.__i
